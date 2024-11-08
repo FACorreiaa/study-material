@@ -129,8 +129,8 @@ API Server: The frontend of the control plane, which handles communication with 
 Scheduler: Determines on which node a container should run based on resource availability.
 Controller Manager: Ensures the desired state of the cluster, such as scaling applications.
 etcd: A distributed key-value store that holds cluster state data.
+Virtual Nerwork: connect all nodes together. 
 Pods:
-
 A Pod is the smallest deployable unit in Kubernetes. It can contain one or more containers that share the same network namespace and storage.
 Typically, a single Pod runs a single container, but in some cases, multiple containers in a Pod can work together (e.g., a main container and a sidecar container).
 Deployments:
