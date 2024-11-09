@@ -1,5 +1,4 @@
 # Blockchain Fundamentals
-
 1. Proof-of-Work (PoW) vs. Proof-of-Stake (PoS)
 Proof-of-Work (PoW):
 
